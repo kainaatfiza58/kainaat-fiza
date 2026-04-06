@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kainaat Shabbir | Web Developer Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════
+   MODERN COLUMN LAYOUT DESIGN
+═══════════════════════════════════════════ */
+:root {
+  --bg-body:   #000000; 
+  --bg-card:   #000000; 
+  --cyan:      #22d3ee;
+  --text-main: #f0f6fc;
+  --text-dim:  #8b949e;
+  --border:    rgba(34, 211, 238, 0.15);[]
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Plus Jakarta Sans', 'sans-serif';
+  background: var(--bg-body);
+  color: var(--text-main);
+  line-height: 1.6;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* --- TOP HEADER --- */
+header {
+  text-align: center;
+  padding: 80px 20px;
+  background: radial-gradient(circle at center, rgba(34, 211, 238, 0.1) 0%, transparent 80%);
+}
+.brand h1 { font-size: clamp(45px, 10vw, 70px); font-weight: 800; letter-spacing: -3px; }
+.brand h1 span { color: var(--cyan); text-shadow: 0 0 25px rgba(34, 211, 238, 0.4); }
+.tagline { font-family: 'JetBrains Mono'; color: var(--text-dim); font-size: 14px; margin-top: 10px; }
+
+/* --- COLUMN CONTENT SECTIONS --- */
+.content-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  padding: 40px;
+  border-radius: 24px;
+  transition: 0.3s ease;
+}
+.card:hover { border-color: var(--cyan); box-shadow: 0 10px 40px rgba(0,0,0,0.5); }
+
+h2 { 
+  font-size: 22px; font-weight: 700; color: var(--cyan); 
+  margin-bottom: 30px; display: flex; align-items: center; gap: 15px;
+  text-transform: uppercase;
+}
+h2::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+
+/* --- SKILLS WITH ENGLISH --- */
+.skill-box { margin-bottom: 25px; }
+.skill-box h4 { font-size: 14px; color: var(--text-main); margin-bottom: 12px; font-family: 'JetBrains Mono'; }
+.tag-cloud { display: flex; flex-wrap: wrap; gap: 10px; }
+.tag { background: rgba(34, 211, 238, 0.05); color: var(--cyan); font-size: 12px; padding: 8px 16px; border-radius: 8px; border: 1px solid var(--border); }
+.skill-desc { font-size: 13px; color: var(--text-dim); margin-top: 8px; font-style: italic; }
+
+/* --- EXPERIENCE --- */
+.exp-item { margin-bottom: 35px; border-left: 2px solid var(--border); padding-left: 25px; position: relative; }
+.exp-item::before { content: ''; position: absolute; left: -6px; top: 0; width: 10px; height: 10px; background: var(--cyan); border-radius: 50%; box-shadow: 0 0 10px var(--cyan); }
+.exp-title { font-size: 18px; font-weight: 700; }
+.exp-date { font-family: 'JetBrains Mono'; font-size: 12px; color: var(--cyan); margin-bottom: 10px; }
+.exp-bullets { list-style: none; font-size: 14px; color: var(--text-dim); margin-top: 10px; }
+.exp-bullets li { margin-bottom: 8px; }
+
+/* --- FOOTER CONTACT BOX --- */
+.contact-footer {
+  margin-top: 60px;
+  background: linear-gradient(135deg, #0d1117 0%, #161b22 100%);
+  border: 2px solid var(--cyan);
+  padding: 40px;
+  border-radius: 30px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0, 212, 255, 0.1);
+}
+.contact-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.info-item { font-family: 'JetBrains Mono'; font-size: 14px; }
+.info-item span { display: block; color: var(--cyan); font-size: 11px; text-transform: uppercase; margin-bottom: 5px; }
+
+@media (max-width: 600px) {
+  .contact-grid { flex-direction: column; gap: 20px; }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <div class="brand">
+      <h1>KAINAAT <span>SHABBIR</span></h1>
+      <p class="tagline">&lt; Professional Web Developer & Software Engineer /&gt;</p>
+    </div>
+  </header>
+
+  <div class="content-stack">
+    
+    <div class="card">
+      <h2>Profile Summary</h2>
+      <p style="color: var(--text-dim); font-size: 16px;">
+        Highly motivated BS Software Engineering (BSSE) student and versatile Web Developer. Expert in building fully functional E-commerce stores using WordPress & Elementor Pro. Specializing in cloning premium designs with 100% accuracy and delivering high-quality, responsive web solutions.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Technical & Language Skills</h2>
+      
+      <div class="skill-box">
+        <h4>WordPress & CMS Expertise</h4>
+        <div class="tag-cloud">
+          <span class="tag">Elementor Pro</span>
+          <span class="tag">WooCommerce</span>
+          <span class="tag">WP-Cloning</span>
+        </div>
+        <p class="skill-desc">Fluent in creating professional documentation and technical guides for WordPress projects.</p>
+      </div>
+
+      <div class="skill-box">
+        <h4>Frontend Development</h4>
+        <div class="tag-cloud">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">VS Code</span>
+          <span class="tag">Git</span>
+        </div>
+        <p class="skill-desc">Ability to write clean, commented code and communicate technical concepts effectively in English.</p>
+      </div>
+
+      <div class="skill-box">
+        <h4>Professional Communication</h4>
+        <div class="tag-cloud">
+          <span class="tag">English (Professional)</span>
+          <span class="tag">Technical Writing</span>
+          <span class="tag">Client Management</span>
+        </div>
+        <p class="skill-desc">Expertise in handling English-speaking clients and translating business requirements into technical features.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Work Experience</h2>
+      
+      <div class="exp-item">
+        <p class="exp-title">Freelance Web Developer</p>
+        <p class="exp-date">Jan 2025 - Present</p>
+        <ul class="exp-bullets">
+          <li>• Developed end-to-end E-commerce stores with WooCommerce.</li>
+          <li>• Successfully cloned 10+ premium website layouts for international clients.</li>
+          <li>• Provided technical support and SEO optimization services.</li>
+        </ul>
+      </div>
+
+      <div class="exp-item">
+        <p class="exp-title">Self-Employed (Frontend Projects)</p>
+        <p class="exp-date">2025 - Present</p>
+        <ul class="exp-bullets">
+          <li>• Crafted responsive, pixel-perfect portfolios using modern CSS techniques.</li>
+          <li>• Focused on high-performance loading and cross-browser testing.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Education History</h2>
+      <div class="exp-item">
+        <p class="exp-title">ITECH UNIVERSITY</p>
+        <p class="exp-date">2024 - Present</p>
+        <p style="font-size:14px; color:var(--text-dim)">Bachelor of Science in Software Engineering (BSSE)</p>
+      </div>
+      <div class="exp-item">
+        <p class="exp-title">CONCORDIA COLLEGE</p>
+        <p class="exp-date">2022 - 2024</p>
+        <p style="font-size:14px; color:var(--text-dim)">FSc Pre-Medical (A-Grade)</p>
+      </div>
+    </div>
+
+    <div class="contact-footer">
+      <h2 style="justify-content: center; border: none; margin-bottom: 10px;">Get In Touch</h2>
+      <p style="font-size: 13px; color: var(--text-dim); margin-bottom: 20px;">Let's collaborate on your next big project!</p>
+      <div class="contact-grid">
+        <div class="info-item"><span>Email Address</span>Kinaatfiza@gmail.com</div>
+        <div class="info-item"><span>Phone Number</span>+923235823056</div>
+        <div class="info-item"><span>Current Location</span>Gujranwala Rahwali cantt, Pakistan</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
